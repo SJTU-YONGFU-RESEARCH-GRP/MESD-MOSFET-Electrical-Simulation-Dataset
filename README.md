@@ -56,7 +56,3 @@ The `scripts` folder provides examples for the simulation of MOSFET devices. `ne
 ## License
 
 This repository is licensed under the terms of the Creative Commons Attribution 4.0 International License.
-
-## LDE Data
-
-See the [layout-dependent effect (LDE) dataset documentation](MESD2.0/LDE/README.md).
