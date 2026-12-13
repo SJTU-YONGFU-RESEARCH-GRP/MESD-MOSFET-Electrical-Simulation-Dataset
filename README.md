@@ -59,9 +59,4 @@ This repository is licensed under the terms of the Creative Commons Attribution 
 
 ## LDE Data
 
-The layout-dependent effect (LDE) data are in `MESD2.0/LDE`.
-
-| Effect | Description | Parameters |
-|--------|-------------|------------|
-| LOD (Length of Diffusion) | STI stress varies with the distance from the gate to the diffusion edges | `SA`, `SB` |
-| OSE (Oxide Spacing Effect) | STI stress varies with the spacing between adjacent diffusion regions | `SODXA`, `SODXB` |
+See the [layout-dependent effect (LDE) dataset documentation](MESD2.0/LDE/README.md).
